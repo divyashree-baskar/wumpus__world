@@ -1,5 +1,4 @@
 <h1>ExpNo 9: Solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic</h1> 
-<h3> Date: </h3>
 <h3>Name:  DIVYASHREE B          </h3>
 <h3>Register Number: 212224040081              </h3>
 <H3>Aim:</H3>
@@ -7,7 +6,7 @@
     To solve  Wumpus World Problem using Python demonstrating Inferences from Propositional Logic
 </p>
 <h1>Problem Description</h1>
-<hr>
+
 <h2>Wumpus World</h2>
 <hr>
 The Wumpus world is a simple world example to illustrate the worth of a knowledge-based agent and to represent knowledge representation.
